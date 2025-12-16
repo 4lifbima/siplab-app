@@ -9,8 +9,8 @@ export default function AdminDashboard() {
       {/* Hero Section */}
       <div className="relative w-full rounded-3xl overflow-hidden bg-primary shadow-2xl shadow-blue-900/30">
         {/* Decorative Blobs */}
-        <div className="absolute top-0 right-0 w-64 h-64 bg-blue-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20" />
-        <div className="absolute -bottom-8 left-20 w-72 h-72 bg-purple-500 rounded-full mix-blend-multiply filter blur-3xl opacity-20" />
+        <div className="absolute top-0 right-0 w-64 h-64 bg-blue-800 rounded-full mix-blend-multiply filter blur-3xl opacity-20" />
+        <div className="absolute -bottom-8 left-20 w-72 h-72 bg-purple-800 rounded-full mix-blend-multiply filter blur-3xl opacity-20" />
 
         <div className="relative z-10 px-8 py-10 sm:px-12 sm:py-12 flex flex-col md:flex-row items-center justify-between gap-8">
           <div className="text-left space-y-4 max-w-2xl">

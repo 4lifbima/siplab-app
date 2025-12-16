@@ -3,13 +3,16 @@ import { Routes, Route, Navigate } from 'react-router-dom'
 import Layout from './layouts/Layout.jsx'
 import Login from './pages/Login.jsx'
 import AdminDashboard from './pages/admin/AdminDashboard.jsx'
+import AdminLabs from './pages/admin/AdminLabs.jsx'
 import AdminBorrowings from './pages/admin/AdminBorrowings.jsx'
 import AdminUsers from './pages/admin/AdminUsers.jsx'
 import AdminHistory from './pages/admin/AdminHistory.jsx'
+import AdminProfile from './pages/admin/AdminProfile.jsx'
 import StudentDashboard from './pages/student/StudentDashboard.jsx'
 import StudentLabs from './pages/student/StudentLabs.jsx'
 import StudentNewBorrowing from './pages/student/StudentNewBorrowing.jsx'
 import StudentMyBorrowings from './pages/student/StudentMyBorrowings.jsx'
+import StudentProfile from './pages/student/StudentProfile.jsx'
 import { AdminRoute, StudentRoute } from './components/routeGuards.jsx'
 
 function App() {
@@ -22,9 +25,11 @@ function App() {
       <Route element={<AdminRoute />}>
         <Route element={<Layout />}>
           <Route path="/admin" element={<AdminDashboard />} />
+          <Route path="/admin/labs" element={<AdminLabs />} />
           <Route path="/admin/peminjaman" element={<AdminBorrowings />} />
           <Route path="/admin/riwayat" element={<AdminHistory />} />
           <Route path="/admin/users" element={<AdminUsers />} />
+          <Route path="/admin/profile" element={<AdminProfile />} />
         </Route>
       </Route>
 
@@ -35,6 +40,7 @@ function App() {
           <Route path="/mahasiswa/lab" element={<StudentLabs />} />
           <Route path="/mahasiswa/pengajuan" element={<StudentNewBorrowing />} />
           <Route path="/mahasiswa/status" element={<StudentMyBorrowings />} />
+          <Route path="/mahasiswa/profile" element={<StudentProfile />} />
         </Route>
       </Route>
 
@@ -48,5 +54,3 @@ function App() {
 }
 
 export default App
-
-

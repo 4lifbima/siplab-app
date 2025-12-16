@@ -1,4 +1,4 @@
-import { Menu, Bell, Moon, Sun } from 'lucide-react'
+import { Menu, Moon, Sun } from 'lucide-react'
 import { useTheme } from '../context/ThemeContext.jsx'
 import { useAuth } from '../context/AuthContext.jsx'
 
@@ -16,22 +16,9 @@ export default function Navbar({ onToggleSidebar }) {
         >
           <Menu className="w-6 h-6" />
         </button>
-        {/* Search Bar (dummy) */}
-        <div className="hidden md:flex items-center gap-2 px-4 py-2 bg-gray-100 dark:bg-slate-800 rounded-full w-64 focus-within:ring-2 focus-within:ring-primary/20 transition-all">
-          <span className="text-gray-400 text-xs">Cari data...</span>
-        </div>
       </div>
 
       <div className="flex items-center gap-4">
-        {/* Notifications */}
-        <button
-          type="button"
-          className="relative p-2 rounded-full text-gray-500 dark:text-gray-300 hover:bg-gray-100 dark:hover:bg-slate-800 transition-colors"
-        >
-          <Bell className="w-5 h-5" />
-          <span className="absolute top-2 right-2 w-2 h-2 bg-red-500 rounded-full border-2 border-white dark:border-slate-900" />
-        </button>
-
         {/* Dark Mode Toggle */}
         <button
           type="button"
@@ -59,5 +46,3 @@ export default function Navbar({ onToggleSidebar }) {
     </header>
   )
 }
-
-

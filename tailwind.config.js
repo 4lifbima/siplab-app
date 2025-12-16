@@ -12,9 +12,9 @@ export default {
       },
       colors: {
         primary: {
-          DEFAULT: '#000B58',
-          light: '#001a8d',
-          dark: '#000630',
+          DEFAULT: '#03297aff',
+          light: '#03297aff',
+          dark: '#03297aff',
         },
         secondary: '#64748b',
       },
